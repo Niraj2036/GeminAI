@@ -1,0 +1,373 @@
+{
+    "components": [
+        {
+            "id": "necklace_chain_main",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "necklace_chain",
+            "render_type": "model",
+            "transform": {
+                "position": [
+                    0,
+                    0,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "id": "leaf_pendant_top",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "leaf_pendant",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "center_left_attachment",
+                "offset": [
+                    0,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.05
+            },
+            "render_type": "model",
+            "transform": {
+                "position": [
+                    -0.6,
+                    0.4,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    15
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "id": "leaf_pendant_bottom",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "leaf_pendant",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "center_bottom_attachment",
+                "offset": [
+                    0,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.05
+            },
+            "render_type": "model",
+            "transform": {
+                "position": [
+                    0.2,
+                    -0.6,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    -10
+                ],
+                "scale": 1.2
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "depth": 0.1,
+                "height": 0.1,
+                "type": "box",
+                "width": 0.2
+            },
+            "id": "slider_top_leaf_connector",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_slider_connector",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "center_left_attachment",
+                "offset": [
+                    0.1,
+                    0.02,
+                    0
+                ],
+                "overlap_depth": 0.03
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    -0.5,
+                    0.2,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    15
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "depth": 0.1,
+                "height": 0.1,
+                "type": "box",
+                "width": 0.2
+            },
+            "id": "slider_bottom_leaf_connector",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_slider_connector",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "center_bottom_attachment",
+                "offset": [
+                    -0.1,
+                    0.02,
+                    0
+                ],
+                "overlap_depth": 0.03
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    0.1,
+                    -0.4,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    -10
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "depth": 0.08,
+                "height": 0.08,
+                "type": "box",
+                "width": 0.15
+            },
+            "id": "slider_chain_left_01",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_slider",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "upper_left_chain",
+                "offset": [
+                    0,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.03
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    -1.2,
+                    0.8,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    30
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "depth": 0.08,
+                "height": 0.08,
+                "type": "box",
+                "width": 0.15
+            },
+            "id": "slider_chain_right_01",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_slider",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "upper_right_chain",
+                "offset": [
+                    0,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.03
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    1,
+                    0.7,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    -30
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "radialSegments": 16,
+                "radius": 0.06,
+                "tube": 0.02,
+                "tubularSegments": 32,
+                "type": "torus"
+            },
+            "id": "chain_end_left",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_end_connector",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "start_point",
+                "offset": [
+                    0.05,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.02
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    -1.6,
+                    1,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    90,
+                    0
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "procedural"
+            },
+            "geometry": {
+                "radialSegments": 16,
+                "radius": 0.06,
+                "tube": 0.02,
+                "tubularSegments": 32,
+                "type": "torus"
+            },
+            "id": "chain_end_right",
+            "materialOverrides": {
+                "color": "#d4af37",
+                "metal": "gold"
+            },
+            "name": "chain_end_connector",
+            "placement": {
+                "attach_to": "necklace_chain_main",
+                "mount_point": "end_point",
+                "offset": [
+                    -0.05,
+                    0,
+                    0
+                ],
+                "overlap_depth": 0.02
+            },
+            "render_type": "geometry",
+            "transform": {
+                "position": [
+                    1.4,
+                    0.9,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    90,
+                    0
+                ],
+                "scale": 1
+            }
+        },
+        {
+            "generated": {
+                "status": "loaded"
+            },
+            "geometry": {},
+            "id": "base_metal",
+            "materialOverrides": {
+                "color": "#b8932a",
+                "metal": "silver",
+                "metalType": "gold_14k"
+            },
+            "model_path": "database/models/522978ce-d70e-43b2-98ab-21781a02b946.obj",
+            "name": "base_metal",
+            "placement": {},
+            "render_type": "model",
+            "transform": {
+                "position": [
+                    0,
+                    0,
+                    0
+                ],
+                "rotation": [
+                    0,
+                    0,
+                    0
+                ],
+                "scale": 0.55
+            }
+        }
+    ],
+    "output": {
+        "base_model": null,
+        "final_glb": "generated_models/final_scene.glb",
+        "status": "completed"
+    },
+    "scene": {}
+}

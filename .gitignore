@@ -1,0 +1,35 @@
+# Root ignore rules for this workspace
+
+# Environment files
+.env
+.env.*
+!.env.example
+backend/.env
+GeminAI/.env
+
+# Python backend artifacts
+backend/venv/
+backend/.venv/
+backend/__pycache__/
+backend/**/*.pyc
+backend/**/*.pyo
+backend/processed/
+backend/processed_images/
+backend/uploads/
+backend/database/models/
+backend/generated_models/
+
+# Frontend artifacts
+GeminAI/node_modules/
+GeminAI/dist/
+GeminAI/dist-ssr/
+GeminAI/.vite/
+
+# General artifacts
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.DS_Store
+Thumbs.db
